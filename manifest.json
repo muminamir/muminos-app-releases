@@ -786,8 +786,8 @@
       {
         "artifacts": {
           "amd64": {
-            "url": "https://github.com/muminamir/muminos-app-releases/releases/download/apps-mumin-tv-1.4.8/muminos-mumin-tv_1.4.8_amd64.deb",
-            "sha256": "3601bb606805977ebc38be6b3addf41ee4a92183e166df4e3e8c23bd814ef465"
+            "url": "https://github.com/muminamir/muminos-app-releases/releases/download/apps-mumin-tv-1.4.9/muminos-mumin-tv_1.4.9_amd64.deb",
+            "sha256": "6ffca77d779dbafd33db9835007e0e90a9367204358038cc95654cf818ffdc08"
           }
         },
         "category": "Media",
@@ -796,7 +796,7 @@
         "name": "Mumin TV",
         "package": "muminos-mumin-tv",
         "probe": "/usr/local/bin/mumin-tv",
-        "version": "1.4.8"
+        "version": "1.4.9"
       },
       {
         "artifacts": {
